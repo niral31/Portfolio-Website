@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Visual Design &amp; Art Direction</title>
+  <meta name="description" content="Independent visual designer's editorial portfolio showcasing Graphic Design, Photoshop, 3D Rendering, and Architecture." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./js/projects.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <div class="custom-cursor" id="customCursor" aria-hidden="true">
+    <div class="cursor-core"><span class="cursor-label" id="cursorLabel">VIEW</span></div>
+  </div>
+
+  <div class="view-veil" id="viewVeil" aria-hidden="true"></div>
+
+  <div class="floating-preview" id="floatingPreview" aria-hidden="true">
+    <div class="floating-preview-caption">
+      <span id="previewIndex">01</span>
+      <span id="previewTag">OPEN ARCHIVE</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a href="#home" class="brand-link" id="brandHomeLink" data-cursor="HOME">
+      <span class="brand-monogram">Niral Ajmeri</span>
+      <span class="brand-role">/ Visual Design</span>
+    </a>
+
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <a href="#about" class="nav-link" data-nav-anchor="about" data-cursor-link>About</a>
+      <a href="#disciplines" class="nav-link" data-nav-anchor="disciplines" data-cursor-link>Selected Works<span class="count">[04]</span></a>
+      <a href="#contact" class="nav-link" data-nav-anchor="contact" data-cursor-link>Contact</a>
+    </nav>
+
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  </header>
+
+  <main class="app-main">
+    <section id="homeView" class="view-section is-active is-entered" aria-label="Portfolio Home">
+      <div class="container">
+        <div class="hero-section" id="about">
+          <div class="hero-meta-bar">
+            <div class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for Selected Commissions</span>
+            </div>
+            <div class="hero-coords">MELBOURNE / AUSTRALIA &mdash; ARCHIVE ED. 2026</div>
+          </div>
+
+          <div class="hero-main-grid">
+            <div class="hero-copy-column">
+              <h1 class="hero-headline" id="heroHeadline">
+                <span class="line"><span class="line-inner">Shaping tactile</span></span>
+                <span class="line"><span class="line-inner"><em>visual worlds</em> across</span></span>
+                <span class="line"><span class="line-inner">image, space &amp; form.</span></span>
+              </h1>
+
+              <div class="hero-about-grid reveal">
+                <div class="hero-about-copy">
+                  <div class="section-eyebrow">00 / Practice</div>
+                  <p class="about-copy">Independent visual designer exploring graphic design, artwork, 3D rendering, and architectural studies. My practice moves between digital and physical mediums, combining considered composition, material exploration, and spatial thinking to create distinctive visual experiences.</p>
+                </div>
+                <div class="about-specs">
+                  <div class="spec-row"><span>Disciplines</span><strong>04 Core Fields</strong></div>
+                  <div class="spec-row"><span>Archive</span><strong id="totalWorksCount">24 Projects</strong></div>
+                  <div class="spec-row"><span>Focus</span><strong>Editorial &amp; Spatial</strong></div>
+                </div>
+              </div>
+            </div>
+
+            <nav class="hero-archive" id="heroArchive" aria-label="Explore portfolio categories">
+              <div class="hero-archive-stage">
+                <div class="hero-archive-layer hero-archive-layer--graphic" data-depth="0.62">
+                  <a class="hero-archive-panel" href="#category/graphic-design" data-home-category-link="graphic-design" data-cursor-link aria-label="Explore Graphic Design">
+                    <span class="hero-archive-artwork"><img src="./assets/images/graphic-design/y13/poster%20final.jpg" alt="Verdant environmental awareness campaign poster" fetchpriority="high"></span>
+                    <span class="hero-archive-label"><span>01 / Identity &amp; print</span><strong>Graphic Design</strong></span>
+                  </a>
+                </div>
+                <div class="hero-archive-layer hero-archive-layer--artwork" data-depth="0.86">
+                  <a class="hero-archive-panel" href="#category/photoshop" data-home-category-link="photoshop" data-cursor-link aria-label="Explore Artwork">
+                    <span class="hero-archive-artwork"><img src="./assets/images/photoshop/manipulation/glow-deer2.jpg" alt="Surreal deer in a glowing forest" fetchpriority="high"></span>
+                    <span class="hero-archive-label"><span>02 / Digital studies</span><strong>Artwork</strong></span>
+                  </a>
+                </div>
+                <div class="hero-archive-layer hero-archive-layer--rendering" data-depth="0.42">
+                  <a class="hero-archive-panel" href="#category/3d-rendering" data-home-category-link="3d-rendering" data-cursor-link aria-label="Explore 3D Rendering">
+                    <span class="hero-archive-artwork"><img src="./assets/images/3d-rendering/Japanese%20Forest.png" alt="Atmospheric Japanese forest rendered in 3D" fetchpriority="high"></span>
+                    <span class="hero-archive-label"><span>03 / Light &amp; form</span><strong>3D Rendering</strong></span>
+                  </a>
+                </div>
+                <div class="hero-archive-layer hero-archive-layer--architecture" data-depth="0.72">
+                  <a class="hero-archive-panel" href="#category/architecture" data-home-category-link="architecture" data-cursor-link aria-label="Explore Architecture">
+                    <span class="hero-archive-artwork"><img src="./assets/images/architecture/dpt/Untitled_3.jpg" alt="Architectural drawing and design process" fetchpriority="high"></span>
+                    <span class="hero-archive-label"><span>04 / Spatial work</span><strong>Architecture</strong></span>
+                  </a>
+                </div>
+              </div>
+              <div class="hero-archive-note"><span>Selected fragments</span><span>01 — 04</span></div>
+            </nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="disciplines-section" id="disciplines">
+        <div class="container">
+          <div class="disciplines-header reveal">
+            <div class="section-eyebrow">01&mdash;04 / Disciplines</div>
+            <div class="disciplines-subtitle">Select a discipline to enter the gallery</div>
+          </div>
+          <div class="category-list" id="categoryList" role="list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galleryView" class="view-section" aria-label="Category Gallery">
+      <div class="gallery-sticky-bar">
+        <div class="gallery-sticky-inner">
+          <button type="button" class="back-btn" id="backToHomeBtn" data-cursor="BACK">
+            <span aria-hidden="true">&larr;</span><span>Back to All Disciplines</span>
+          </button>
+          <div class="switcher-tabs" id="switcherTabs" role="tablist" aria-label="Switch Discipline"></div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="gallery-hero">
+          <div class="gallery-hero-grid">
+            <div>
+              <span class="gallery-index-tag" id="galleryIndexTag">01 / DISCIPLINE</span>
+              <h2 class="gallery-title" id="galleryTitle">Graphic Design</h2>
+            </div>
+            <p class="gallery-statement" id="galleryStatement"></p>
+          </div>
+        </div>
+        <div class="works-section">
+          <div class="editorial-grid" id="editorialGrid"></div>
+          <section class="gallery-portfolio-cta" id="galleryPortfolioCta" aria-label="Related portfolio" hidden>
+            <a class="gallery-portfolio-link" id="architecturePortfolioLink" href="https://www.behance.net/gallery/252430999/Architecture-Portfolio" target="_blank" rel="noopener noreferrer" data-cursor-link hidden>
+              <span>View Architecture Portfolio</span>
+              <svg aria-hidden="true" viewBox="0 0 14 14"><path d="M2 12 12 2M5 2h7v7" /></svg>
+            </a>
+            <a class="gallery-portfolio-link" id="graphicDesignPortfolioLink" href="https://www.behance.net/gallery/252989881/Graphic-Design-Portfolio" target="_blank" rel="noopener noreferrer" data-cursor-link hidden>
+              <span>View Graphic Design Portfolio</span>
+              <svg aria-hidden="true" viewBox="0 0 14 14"><path d="M2 12 12 2M5 2h7v7" /></svg>
+            </a>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <footer class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div>
+            <div class="section-eyebrow">05 / Inquiries</div>
+            <h2 class="contact-heading">Have a project in mind?<br />Let&rsquo;s create something <em>meaningful</em></h2>
+          </div>
+          <div class="contact-actions">
+            <button type="button" class="email-copy-btn" id="emailCopyBtn" data-email="niral@ajmeri.net" data-cursor="COPY"><span>niral@ajmeri.net</span></button>
+            <div class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></div>
+            <div class="social-links">
+              <a href="https://www.instagram.com/niral_ajmeri" class="social-pill" target="_blank" rel="noopener noreferrer" data-cursor-link>Instagram</a>
+              <a href="https://www.behance.net/nirala" class="social-pill" target="_blank" rel="noopener noreferrer" data-cursor-link>Behance</a>
+              <a href="https://www.linkedin.com/in/REPLACE_WITH_YOUR_PROFILE/" class="social-pill" target="_blank" rel="noopener noreferrer" data-cursor-link>LinkedIn</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Niral Ajmeri &mdash; All Rights Reserved</span>
+          <span>Selected Works Portfolio</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="project-viewer" id="projectViewer" role="dialog" aria-modal="true" aria-labelledby="viewerTitle" aria-hidden="true">
+    <div class="viewer-topbar">
+      <div class="viewer-counter" id="viewerCounter">
+        <span class="counter-num">01 / 06</span><span class="counter-sep">&mdash;</span><span class="counter-cat">GRAPHIC DESIGN</span>
+      </div>
+      <button type="button" class="viewer-close" id="viewerClose" data-cursor="CLOSE">Close [ESC]</button>
+    </div>
+    <div class="viewer-body">
+      <div class="viewer-media-column">
+        <div class="viewer-stage" id="viewerStage">
+          <img id="viewerImg" src="" alt="" />
+          <button type="button" class="viewer-image-nav viewer-image-prev" id="viewerImagePrev" aria-label="Previous image" data-cursor-link>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></svg>
+          </button>
+          <button type="button" class="viewer-image-nav viewer-image-next" id="viewerImageNext" aria-label="Next image" data-cursor-link>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></svg>
+          </button>
+        </div>
+        <div class="viewer-plate-bar" id="viewerPlateBar">
+          <p class="viewer-image-caption" id="viewerImageCaption"></p>
+          <div class="viewer-plate-controls" id="viewerPlateControls" aria-label="Project Images"></div>
+        </div>
+      </div>
+      <div class="viewer-details">
+        <span class="viewer-tag" id="viewerTag">2026 / MEDIUM</span>
+        <h3 class="viewer-title" id="viewerTitle">Project Title</h3>
+        <p class="viewer-desc" id="viewerDesc"></p>
+        <div class="viewer-specs">
+          <div><span>Discipline</span><span id="viewerSpecDiscipline"></span></div>
+          <div><span>Medium</span><span id="viewerSpecMedium"></span></div>
+          <div><span>Year</span><span id="viewerSpecYear"></span></div>
+          <div><span>Context</span><span id="viewerSpecContext"></span></div>
+        </div>
+        <div class="viewer-nav">
+          <button type="button" class="viewer-nav-btn" id="viewerPrev" data-cursor="PREV">&larr; Previous</button>
+          <button type="button" class="viewer-nav-btn" id="viewerNext" data-cursor="NEXT">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
